@@ -8,9 +8,9 @@ from typing import List
 
 
 conf = ConnectionConfig(
-    MAIL_USERNAME = "kollurisanthoshkumar30k@gmail.com",
-    MAIL_PASSWORD = "ajqo rkpr rwby lrwn",
-    MAIL_FROM = "kollurisanthoshkumar30k@gmail.com",
+    MAIL_USERNAME = "kollurisanthosh@gmail.com",
+    MAIL_PASSWORD = "----",
+    MAIL_FROM = "kolluri@gmail.com",
     MAIL_PORT = 587,
     MAIL_SERVER = "smtp.gmail.com",
     MAIL_FROM_NAME="santhosh_Tech_FastApi",
