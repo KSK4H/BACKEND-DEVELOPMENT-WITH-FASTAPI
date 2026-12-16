@@ -1,0 +1,11 @@
+pip install alembic
+
+alembic init migrations
+
+config.set_main_option("sqlalchemy.url", settings.DB_CONNECTION)
+
+alembic revision --autogenerate -m "add user_id to tasks"
+
+alembic upgrade head
+
+alembic stamp head
